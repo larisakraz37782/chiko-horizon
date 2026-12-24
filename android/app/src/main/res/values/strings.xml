@@ -1,0 +1,83 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Chiko Horizon</string>
+
+    <string name="splash_title">CHIKO HORIZON</string>
+    <string name="splash_subtitle">FIND THE SAFE LIGHT</string>
+    <string name="loading">LOADING</string>
+
+    <string name="menu_title">CHIKO HORIZON</string>
+    <string name="menu_tagline">REMEMBER THE LIGHT, THEN JUMP</string>
+    <string name="play">PLAY</string>
+    <string name="route_map">ROUTE MAP</string>
+    <string name="tutorial">TUTORIAL</string>
+    <string name="tutorial_done_tag">DONE</string>
+
+    <string name="stat_best">BEST</string>
+    <string name="stat_routes">ROUTES</string>
+    <string name="stat_score">SCORE</string>
+    <string name="stat_marks">MARKS</string>
+    <string name="fraction">%1$d/%2$d</string>
+
+    <string name="route_line">ROUTE %1$d - %2$s</string>
+    <string name="route_1_name">SUNRISE MEADOW</string>
+    <string name="route_2_name">AMBER RIDGE</string>
+    <string name="route_3_name">LANTERN NEST</string>
+
+    <string name="map_title">ROUTE MAP</string>
+    <string name="map_subtitle">PICK A SHORT ROUTE</string>
+    <string name="route_steps_line">SHORT ROUTE - %1$d JUMPS</string>
+    <string name="route_marks_line">%1$d LIGHT MARKS</string>
+    <string name="route_nest">DAWN NEST</string>
+    <string name="locked">LOCKED</string>
+    <string name="locked_unlock_hint">WIN ROUTE %1$d TO OPEN</string>
+    <string name="locked_tap_hint">FINISH THE ROUTE BEFORE IT TO OPEN THIS ONE</string>
+    <string name="selected">SELECTED</string>
+    <string name="selected_mark">✓</string>
+    <string name="no_light_yet">NO LIGHT COLLECTED YET</string>
+
+    <string name="menu">MENU</string>
+    <string name="back">BACK</string>
+    <string name="tutorial_title">TUTORIAL</string>
+    <string name="tutorial_step">STEP %1$d OF 2</string>
+    <string name="tutorial_watch">WATCH THE HORIZON. ONE ISLAND LIGHTS UP - THAT ONE IS SAFE.</string>
+    <string name="tutorial_pick">NOW PICK IT. THE LIGHT IS ALREADY GONE.</string>
+    <string name="tutorial_wrong">NOT THAT ONE. NOBODY LOSES A MARK HERE - WATCH AGAIN.</string>
+    <string name="tutorial_good">GOOD. ONE MORE, AND THE CHAIN GETS LONGER.</string>
+    <string name="tutorial_ready">READY. THE HORIZON IS WAITING.</string>
+
+    <string name="go_left">GO LEFT</string>
+    <string name="go_ahead">GO AHEAD</string>
+    <string name="go_right">GO RIGHT</string>
+    <string name="recall">RECALL %1$d</string>
+    <string name="attempts">ATTEMPTS %1$d</string>
+    <string name="marks_counter">MARKS %1$d/%2$d</string>
+    <string name="chain_chip">CHAIN x%1$d</string>
+
+    <string name="hint_waking">THE HORIZON IS WAKING UP</string>
+    <string name="hint_watch">WATCH THE SAFE LIGHT</string>
+    <string name="hint_pick_one">PICK THE ISLAND YOU REMEMBER</string>
+    <string name="hint_enter_two">ENTER 2 JUMPS IN ORDER</string>
+    <string name="hint_enter_three">ENTER 3 JUMPS IN ORDER</string>
+    <string name="hint_fumble">THE LIGHT SLIPPED AWAY</string>
+
+    <string name="state_light_window">LIGHT WINDOW %1$d OF 10</string>
+    <string name="state_locked_light">LOCKED WHILE THE LIGHT PLAYS</string>
+    <string name="state_no_recall">NO RECALL LEFT</string>
+    <string name="state_selected_route">SELECTED</string>
+    <string name="state_locked_route">LOCKED</string>
+
+    <string name="result_win">DAWN NEST REACHED</string>
+    <string name="result_partial">NEST REACHED, LIGHT INCOMPLETE</string>
+    <string name="result_lose">THE HORIZON WENT DARK</string>
+    <string name="new_record">NEW RECORD</string>
+    <string name="play_again">PLAY AGAIN</string>
+
+    <string name="cd_chiko">CHIKO THE BIRD</string>
+    <string name="cd_nest">DAWN NEST</string>
+    <string name="cd_mark">LIGHT MARK</string>
+    <string name="cd_island">FLOATING ISLAND</string>
+    <string name="cd_feather">FEATHER</string>
+    <string name="cd_logo">CHIKO HORIZON EMBLEM</string>
+</resources>
+

@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.ChikoHorizon" parent="android:Theme.Material.NoActionBar">
+        <item name="android:windowBackground">@drawable/ic_window_background</item>
+        <item name="android:statusBarColor">#001B2434</item>
+        <item name="android:navigationBarColor">#001B2434</item>
+    </style>
+</resources>
